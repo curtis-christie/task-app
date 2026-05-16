@@ -1,5 +1,9 @@
 import pg from "pg";
 
+/* ============================================
+  PostgreSQL Connection Pool
+============================================ */
+
 const { Pool } = pg;
 
 const pool = new Pool({
