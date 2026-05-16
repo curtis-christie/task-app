@@ -1,3 +1,12 @@
 {
-  "cSpell.words": ["pern", "PERN", "pgcrypto", "TIMESTAMPZ"]
+  "cSpell.words": [
+    "dotcloud",
+    "flymake",
+    "gopath",
+    "pern",
+    "PERN",
+    "pgcrypto",
+    "pyenv",
+    "TIMESTAMPZ"
+  ]
 }
