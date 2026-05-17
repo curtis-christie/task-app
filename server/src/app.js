@@ -2,12 +2,13 @@ import express from "express";
 import cors from "cors";
 import pool from "./db/pool.js";
 import { taskRouter } from "./routes/taskRoutes.js";
+import { errorHandler } from "./middleware/errorMiddleware.js";
 
 /* ============================================
   Express App Setup
 ============================================ */
 
-const app = express();
+export const app = express();
 
 /* ============================================
   Global Middleware
@@ -57,16 +58,4 @@ app.use("/api/tasks", taskRouter);
   ================================
 */
 
-app.use((error, req, res, next) => {
-  console.error(error);
-
-  res.status(500).json({
-    error: {
-      message: "Something went wrong on the server.",
-      code: "INTERNAL_ERROR",
-      details: [],
-    },
-  });
-});
-
-export default app;
+app.use(errorHandler);
